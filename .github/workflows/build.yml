@@ -6,6 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip escrebind.zip
+      - run: sed -i 's/client\.options\.KeyBinding/client.option.KeyBinding/' escrebind/src/main/java/com/example/escrebind/EscRebind.java
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
